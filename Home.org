@@ -1,0 +1,3 @@
+Welcome to the Scrapscript wiki!
+
+Here you'll find links to interesting resources we have found over the course of developing the language as well as additional information about the Scrapscript language, interpreter and compiler.
