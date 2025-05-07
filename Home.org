@@ -2,8 +2,8 @@ Welcome to the Scrapscript wiki!
 
 Here you'll find links to interesting resources we have found over the course of developing the language as well as additional information about the Scrapscript language, interpreter and compiler.
 
-https://github.com/msgpack/msgpack/blob/master/spec.md -> https://github.com/tekknolagi/scrapscript/issues/44
-
-http://cbor.schmorp.de/value-sharing -> https://github.com/tekknolagi/scrapscript/issues/47
-
-https://abarker.github.io/typped/pratt_parsing_intro.html -> https://github.com/tekknolagi/scrapscript/issues/84
+| Topic              | Link                                              | GitHub Issue                                        |
+|--------------------+---------------------------------------------------+-----------------------------------------------------|
+| MessagePack        | [[https://github.com/msgpack/msgpack/blob/master/spec.md][MessagePack specification]]                         | [[https://github.com/tekknolagi/scrapscript/issues/84][Implement more space efficient binary serialization]] |
+| CBOR Value Sharing | [[http://cbor.schmorp.de/value-sharing][Value Sharing]]                                     | [[https://github.com/tekknolagi/scrapscript/issues/47][Recursive serialization]]                             |
+| Pratt Parsing      | [[https://abarker.github.io/typped/pratt_parsing_intro.html][Introduction to Pratt parsing and its terminology]] | [[https://github.com/tekknolagi/scrapscript/issues/84][Make the parser drive the lexer]]                     |
